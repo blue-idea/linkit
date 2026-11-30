@@ -22,7 +22,7 @@
 
 ---
 
-> 🧩 **From the same maker**: [LiorUI](https://github.com/blue-idea/liorui) — turn the ideas in your Linkit collection into runnable prototypes. Local-first, free, bring your own model key. Early release (v0.1); feedback welcome.
+> 🧩 **From the same maker**: [LiorUI](https://github.com/blue-idea/liorui) — a local, free, fast UI design tool. Describe an interface in one sentence and get an editable page with live preview. No sign-up, nothing leaves your machine, bring your own model key. Early release (v0.1); feedback welcome.
 
 > **Your bookmarks are a graveyard.** You save a link, swear you'll read it later, and never find it again. Linkit fixes that — with AI that actually remembers for you.
 
