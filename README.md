@@ -22,6 +22,8 @@
 
 ---
 
+> 🧩 **From the same maker**: [LiorUI](https://github.com/blue-idea/liorui) — turn the ideas in your Linkit collection into runnable prototypes. Local-first, free, bring your own model key. Early release (v0.1); feedback welcome.
+
 > **Your bookmarks are a graveyard.** You save a link, swear you'll read it later, and never find it again. Linkit fixes that — with AI that actually remembers for you.
 
 **Linkit** is a desktop bookmark manager built for knowledge workers. AI summaries, semantic search, and a knowledge graph turn saved links into real assets. Collections let you group ideas across categories; link health checks and duplicate detection keep your library clean; one-click import from Chrome, Firefox, Edge, Safari and other bookmark services gets you started in seconds. Twelve beautiful themes, **dual-track local-first storage and cloud sync — completely free with no paywalls**, your data is always yours. Connect any OpenAI-compatible API or a local model (Ollama, etc.) for full AI features. Available on macOS, Windows, and Linux.
